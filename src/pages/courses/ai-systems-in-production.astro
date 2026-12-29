@@ -1,0 +1,56 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+const payLink = 'https://rzp.io/rzp/jq9x6mq';
+---
+
+<BaseLayout title="AI Systems in Production | Aishit Dharwal" description="Recorded online course on building, hardening and deploying AI agents. ₹24,999.">
+  <div class="container">
+    <section class="legal-hero">
+      <a href="/#courses" class="back-link">← All courses</a>
+      <h1>AI Systems in Production</h1>
+      <p class="legal-date">Agentic Edition · Recorded course · ₹24,999</p>
+    </section>
+
+    <div class="legal-body">
+      <p>Build agents that don't just demo - they deploy. A recorded course for engineers who can build an AI prototype and now need to ship one that holds up in production.</p>
+
+      <div class="legal-callout">
+        <p class="legal-bold">Fee: ₹24,999 per person</p>
+        <p>One-time payment. Pay securely through Razorpay.</p>
+        <p><a class="enrol-btn" href={payLink}>Enrol and pay ₹24,999</a></p>
+      </div>
+
+      <h2>Format</h2>
+      <ul>
+        <li>Recorded sessions from our July 2026 cohort, taken at your own pace</li>
+        <li>This is a recorded course. It does not include live classes</li>
+        <li>Delivered online. Access details are shared by email after payment</li>
+      </ul>
+
+      <h2>What You'll Cover</h2>
+      <ul>
+        <li><strong>Build:</strong> your first working agent, end to end</li>
+        <li><strong>Reliable:</strong> making its behaviour dependable</li>
+        <li><strong>Orchestrate:</strong> tools and multiple agents, with MCP and A2A</li>
+        <li><strong>Harden and Ship:</strong> deploying to AWS Bedrock AgentCore</li>
+      </ul>
+
+      <h2>What You'll Build</h2>
+      <p>A Support and Ops Resolution Agent, built step by step through the course.</p>
+
+      <h2>Before You Join</h2>
+      <ul>
+        <li>You've built at least one AI prototype with Python and an LLM API</li>
+        <li>You have your own AWS account. AWS usage is billed to you by AWS and isn't part of the fee</li>
+      </ul>
+
+      <h2>Policies</h2>
+      <p>Please read the <a href="/terms">Terms & Conditions</a>, <a href="/refund-policy">Refund Policy</a>, <a href="/cancellation-policy">Cancellation Policy</a> and <a href="/shipping-policy">Shipping and Exchange Policy</a> before paying. Questions? <a href="/contact">Contact us</a>.</p>
+    </div>
+  </div>
+</BaseLayout>
+
+<style>
+  .enrol-btn { display: inline-block; padding: 0.7rem 1.3rem; border-radius: 6px; background: var(--accent); color: #fff !important; font-weight: 500; border-bottom: none !important; }
+  .enrol-btn:hover { opacity: 0.9; }
+</style>
