@@ -3,6 +3,16 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 
 const courses = [
   {
+    title: "AI Systems in Production",
+    description: "Agentic Edition. A recorded course on building, hardening and deploying AI agents that hold up in production.",
+    tags: ["Agents", "MCP", "A2A", "AWS Bedrock AgentCore"],
+    status: "open",
+    statusLabel: "Recorded course",
+    price: "₹24,999",
+    seats: null,
+    link: "/courses/ai-systems-in-production",
+  },
+  {
     title: "Advanced RAG Mastery",
     description: "Stuck at 60-70% accuracy? This 4-week intensive teaches production decision-making - when to use hybrid search, whether re-ranking is worth the latency cost, and how to prove any of it actually helped. Deploy to AWS with monitoring. 8 seats left.",
     tags: ["RAG", "LangChain", "Pinecone", "RAGAS", "AWS Lambda", "DeepEval"],
@@ -139,6 +149,7 @@ const courses = [
                   {course.tags.map(tag => (
                     <span class="course-tag">{tag}</span>
                   ))}
+                  {course.price && <span class="course-tag">{course.price}</span>}
                   <span class={`course-tag status-${course.status}`}>{course.statusLabel}</span>
 
                 </div>
